@@ -2,3 +2,8 @@ name = "openlist-cinema"
 main = "worker.js"
 compatibility_date = "2026-12-13"
 keep_vars = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cinema-history"
+database_id = "003bb284-6ebb-481f-8d90-676e1ddd04e4"
